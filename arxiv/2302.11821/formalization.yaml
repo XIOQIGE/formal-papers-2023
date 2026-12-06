@@ -52,5 +52,15 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    The Section 2 slope-recovery claim (main.tex:385-393) is refuted by a
+    rotational continuum of six-line configurations with identical stored code
+    (no_recovery_function_from_section2_code), and Theorems 1 and 2
+    (main.tex:409-412, 464-465) are refuted in both Real RAM models
+    (theorem1_refuted_algebraicRealRAM,
+    theorem2_constant_storage_refuted_algebraicRealRAM). See README.md,
+    Refuted Key Results.
+
 review:
   status: "agent-reviewed"
