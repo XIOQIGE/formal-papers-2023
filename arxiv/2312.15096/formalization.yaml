@@ -53,5 +53,12 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    Lemma 11 (main.tex:506-514) and Lemma 12 (main.tex:577-592) are refuted by
+    the 12-cube path counterexample12 and the unbounded path family
+    counterexampleFamily (disproof_lemma_pillar_surrounded,
+    disproof_lemma_j_sum_of_coords). See README.md, Refuted Key Results.
+
 review:
   status: "agent-reviewed"
