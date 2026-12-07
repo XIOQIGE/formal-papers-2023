@@ -52,5 +52,13 @@ status:
   sorry_count: 0
   sorry_in_definitions: 0
 
+fidelity:
+  divergences: >-
+    README.md#refuted-key-results refutes Theorems 4, 5, 10 and Claims 7, 8: a 4-point set in R^3
+    gives single-swap ratio 3.249 > 1 + sqrt(3), and a 2^{Omega(k^2)} lower bound gives a
+    Theorem 4 counterexample at k = m = 30, d = 60 (see refute_main_composable_coreset_theorem,
+    refute_local_optimality_theorem, refute_nonzero_claim, refute_zero_claim,
+    refute_greedy_offline_approx_theorem). See README.md#refuted-key-results.
+
 review:
   status: "agent-reviewed"
